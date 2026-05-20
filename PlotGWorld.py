@@ -67,6 +67,9 @@ plt.rcParams['figure.dpi'] = FIG_DPI
 plt.rcParams['savefig.bbox'] = 'tight'
 # plt.rcParams['savefig.pad_inches'] = 0.1 // Default = 0.1
 
+# Load image once
+star_img = mpimg.imread("star.png")
+
 
 class PlotGWorld:
 
@@ -180,8 +183,17 @@ class PlotGWorld:
                     ax.text(yy + 0.5, xx + 0.5, agent_annotation, zorder=10, size=annot_font_size,
                             horizontalalignment='center', verticalalignment='center_baseline')
         for apple in apples:
-            ax.text(apple[1] + 0.5, apple[0] + 0.5, '$\U0001F604$', zorder=5, size=annot_font_size,
-                    horizontalalignment='center', verticalalignment='center_baseline', color='red')
+            # ax.text(apple[1] + 0.5, apple[0] + 0.5, '$\U0001F604$', zorder=5, size=annot_font_size,
+            #         horizontalalignment='center', verticalalignment='center_baseline', color='red')
+            imagebox = OffsetImage(star_img, zoom=0.25)  # adjust zoom as needed
+
+            ab = AnnotationBbox(
+                imagebox,
+                (apple[1] + 0.5, apple[0] + 0.5),
+                frameon=False,
+                zorder=10
+            )
+            ax.add_artist(ab)
 
 
         MaxSteps = World.MaxSteps

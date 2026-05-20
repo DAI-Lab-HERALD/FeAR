@@ -33,13 +33,18 @@ from pygame.locals import *
 TIMED = True
 CHEAT_TIMED = True
 RESET_SCORES = False
-RESET_SCORES = True
+# RESET_SCORES = True
+
+
+
+
+
 
 REMOVE_COLLIDING_AGENTS = False
 
 # N_TRIALS = 10
 N_TRIALS = 10
-FEAR_POINTS = 5000
+FEAR_POINTS = 500
 CRASH_POINTS = 1000
 APPLE_POINTS = 500
 # N_APPLES = 20
@@ -48,8 +53,8 @@ N_APPLES = 25
 
 TIME_ACTION_SELECTION = 5000
 # TIME_WINDOW = 5000
-TIME_WINDOW = 500
-FEAR_TIME_WINDOW = 1000
+TIME_WINDOW = 2000
+FEAR_TIME_WINDOW =5000
 
 pygame.init()
 pygame_icon = pygame.image.load('Game_of_FeAR_icon.png')
