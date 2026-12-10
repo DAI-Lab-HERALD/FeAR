@@ -238,3 +238,6 @@ TSWLatexianTemp*
 **.ipynb_checkpoints/**
 
 **/Results/**
+# pixi environments
+.pixi/*
+!.pixi/config.toml
