@@ -5,5 +5,5 @@ pandas~=2.3.3
 seaborn~=0.13.2
 matplotlib~=3.10.7
 cmcrameri~=1.9
-pillow~=11.3.0
+pillow~=13.0.0
 pygame~=2.6.1
